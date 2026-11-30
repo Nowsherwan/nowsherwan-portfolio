@@ -104,12 +104,12 @@ footer{border-top:1px solid var(--line);padding:46px 0 34px;color:var(--mu)}
 <script>
 /* ============ EDIT YOUR CONTENT HERE ============ */
 const SITE={
- email:"",            // e.g. "you@example.com"
- linkedin:"",         // full URL
- github:"",           // full URL
- cv:"",               // e.g. "cv.pdf" once uploaded next to this page
- photo:"",            // path/URL to your portrait
- formEndpoint:""      // email/backend endpoint for the contact form (not connected yet)
+  email:"nowsherwankhan545@gmail.com",
+  linkedin:"https://www.linkedin.com/in/nowsherwan-khan-79173130a/",
+  github:"https://github.com/Nowsherwan",
+  cv:"cv.pdf",
+  photo:"now.jpg",
+  formEndpoint:""
 };
 const SKILLS={
  "Programming":["Python","SQL"],
@@ -158,7 +158,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 const tags=a=>a.map(t=>`<span class="tag">${esc(t)}</span>`).join("");
 const link=(u,t,cls="")=>u?`<a class="btn ${cls}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn" aria-disabled="true" style="opacity:.55;cursor:default" title="Add your link in SITE / PROJECTS">${t} (add link)</span>`;
 const cvBtn=(cls="")=>SITE.cv?`<a class="btn ${cls}" href="${esc(SITE.cv)}" download>Download My CV</a>`:`<span class="btn ${cls}" style="opacity:.7;cursor:default" title="Set SITE.cv to your PDF">Download My CV (add PDF)</span>`;
-const portrait=(lbl)=>`<div class="frame">${SITE.photo?`<img src="${esc(SITE.photo)}" alt="Portrait of Nowsherwan Khan">`:`<span>${lbl}<br>Add your photo in SITE.photo</span>`}</div>`;
+const portrait=(lbl)=>`<div class="frame">${SITE.photo?`<img src="${esc(now.jpg)}" alt="Portrait of Nowsherwan Khan">`:`<span>${lbl}<br>Add your photo in SITE.photo</span>`}</div>`;
 
 const heroViz=`<svg viewBox="0 0 400 500" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="currentColor" style="color:var(--ac)" opacity=".5">
 <g stroke-width="1"><rect x="40" y="70" width="46" height="46" rx="4"/><rect x="40" y="130" width="46" height="46" rx="4"/><rect x="40" y="190" width="46" height="46" rx="4"/></g>
