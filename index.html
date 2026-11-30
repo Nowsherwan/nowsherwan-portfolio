@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nowsherwan Khan – Data Science Graduate | AI & ML</title>
+<meta name="description" content="Portfolio of Nowsherwan Khan, a Data Science graduate from Peshawar building AI applications, data analytics projects and machine learning solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1424;--bg2:#101c31;--line:#22314d;--tx:#e8eef8;--mu:#9fb0c9;--ac:#38bdf8;--ac2:#2563eb;--on:#04121f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f5f8fc;--bg2:#fff;--line:#d5deeb;--tx:#0e1a2e;--mu:#4a5d7a;--ac:#0369a1;--ac2:#1d4ed8;--on:#fff}}
+:root[data-theme="light"]{--bg:#f5f8fc;--bg2:#fff;--line:#d5deeb;--tx:#0e1a2e;--mu:#4a5d7a;--ac:#0369a1;--ac2:#1d4ed8;--on:#fff}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.65 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background-image:radial-gradient(900px 500px at 85% -5%,rgba(56,189,248,.12),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(37,99,235,.10),transparent 60%);background-repeat:no-repeat}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4.3rem)}h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}h3{font-size:1.25rem}
+p{margin:0 0 1em;max-width:68ch}a{color:var(--ac)}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+.sub{color:var(--mu);font-size:1.08rem;max-width:60ch;margin-bottom:2.2em}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;border:1px solid var(--line);color:var(--tx);text-decoration:none;font:600 .95rem Manrope;background:transparent;cursor:pointer;transition:transform .2s,border-color .2s}
+.btn:hover{border-color:var(--ac);transform:translateY(-1px)}
+.btn.p{background:var(--ac);color:var(--on);border-color:var(--ac)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font:600 1.3rem Fraunces;color:var(--tx);text-decoration:none}.logo b{color:var(--ac)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--mu);text-decoration:none;font-size:.92rem;font-weight:500}.links a:hover{color:var(--tx)}
+.links a.btn{color:var(--on);padding:8px 16px}
+#mb{display:none;background:none;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:8px 12px;cursor:pointer}
+@media(max-width:940px){#mb{display:block}.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 22px 18px}.links.open{display:flex}.links a{padding:12px 0;border-bottom:1px solid var(--line)}.links a.btn{margin-top:12px;justify-content:center}}
+.hero{padding:70px 0 90px}
+.hg{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+@media(max-width:860px){.hg{grid-template-columns:1fr}}
+.status{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:.85rem;color:var(--mu);margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:#34d399;box-shadow:0 0 0 4px rgba(52,211,153,.18)}
+.role{color:var(--ac);font-weight:600;margin:0 0 6px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.frame{aspect-ratio:4/5;border:1px dashed var(--line);border-radius:18px;background:var(--bg2);display:grid;place-items:center;color:var(--mu);text-align:center;font-size:.9rem;position:relative;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
+.pipe{margin-top:34px;border:1px solid var(--line);border-radius:14px;padding:14px 18px;background:var(--bg2)}
+.pipe small{color:var(--mu);display:block;margin-top:4px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:22px}
+.tag{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:3px 12px;font-size:.82rem;color:var(--mu);margin:0 6px 6px 0}
+.ag{display:grid;grid-template-columns:.8fr 1.4fr;gap:48px}@media(max-width:860px){.ag{grid-template-columns:1fr}}
+.hl{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.hl li{padding-left:22px;position:relative;color:var(--mu)}.hl li::before{content:"";position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--ac)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.skills h3{font-family:Manrope;font-size:.95rem;color:var(--ac);margin-bottom:12px}
+.proj{display:flex;flex-direction:column;gap:6px;transition:border-color .2s}
+.proj:hover{border-color:var(--ac)}
+.shot{aspect-ratio:16/9;border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--mu);font-size:.85rem;margin-bottom:10px;background:var(--bg)}
+.proj .cat{color:var(--ac);font-size:.85rem;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:14px}
+.row .btn{padding:8px 14px;font-size:.88rem}
+.feat{grid-column:1/-1;display:grid;grid-template-columns:1.1fr 1fr;gap:28px}@media(max-width:860px){.feat{grid-template-columns:1fr}}
+.future{border-style:dashed;color:var(--mu);display:grid;place-content:center;text-align:center;min-height:200px}
+.tl{border-left:2px solid var(--line);padding-left:26px;position:relative;max-width:720px}
+.tl::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.meta{color:var(--mu);font-size:.92rem;margin-bottom:10px}
+.cta-box{text-align:center;border:1px solid var(--line);border-radius:20px;padding:56px 22px;background:linear-gradient(135deg,rgba(37,99,235,.14),rgba(56,189,248,.08))}
+.cta-box p{margin-inline:auto}
+.cg{display:grid;grid-template-columns:1fr 1.2fr;gap:44px}@media(max-width:860px){.cg{grid-template-columns:1fr}}
+.cl{display:grid;gap:12px}
+.cl a{display:block;padding:14px 18px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--tx);background:var(--bg2)}
+.cl a small{display:block;color:var(--mu)}
+form{display:grid;gap:14px}
+label{font-size:.9rem;font-weight:600;display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--tx);background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;width:100%}
+textarea{min-height:130px;resize:vertical}
+#fm{color:var(--mu);font-size:.9rem;min-height:1.4em}
+footer{border-top:1px solid var(--line);padding:46px 0 34px;color:var(--mu)}
+.fg{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
+.fg a{color:var(--mu);text-decoration:none;margin-right:16px}.fg a:hover{color:var(--tx)}
+.disc{border-left:3px solid var(--ac);background:var(--bg2);padding:14px 18px;border-radius:0 10px 10px 0;color:var(--mu);margin:22px 0}
+.back{margin:30px 0 22px}
+.dl{padding:50px 0 80px}
+.dl .blk{margin:44px 0}
+.steps{counter-reset:s;list-style:none;padding:0;display:grid;gap:12px}
+.steps li{counter-increment:s;padding-left:46px;position:relative;color:var(--mu)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;border:1px solid var(--ac);color:var(--ac);display:grid;place-items:center;font-size:.85rem;font-weight:700}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ph{border:1px dashed var(--line);border-radius:12px;padding:30px 18px;text-align:center;color:var(--mu);background:var(--bg2);font-size:.9rem}
+.hero .reveal{animation:up .8s ease both}.hero .reveal:nth-child(2){animation-delay:.12s}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.flow{stroke-dasharray:4 8;animation:flow 2s linear infinite}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<nav><div class="w"><a class="logo" href="#home" data-s="home">N<b>K</b></a>
+<button id="mb" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+<div class="links" id="lk"></div></div></nav>
+<main id="app"></main>
+<footer><div class="w"><div class="fg"><div><h3 style="margin-bottom:4px;color:var(--tx)">Nowsherwan Khan</h3><div>Data Science Graduate | AI & ML Enthusiast</div><p style="margin-top:14px"><em>Driven by curiosity. Built with data. Inspired by AI.</em></p></div>
+<div id="fl"></div></div><p style="margin:30px 0 0;font-size:.88rem">© <span id="yr"></span> Nowsherwan Khan</p></div></footer>
+
+<script>
+/* ============ EDIT YOUR CONTENT HERE ============ */
+const SITE={
+ email:"",            // e.g. "you@example.com"
+ linkedin:"",         // full URL
+ github:"",           // full URL
+ cv:"",               // e.g. "cv.pdf" once uploaded next to this page
+ photo:"",            // path/URL to your portrait
+ formEndpoint:""      // email/backend endpoint for the contact form (not connected yet)
+};
+const SKILLS={
+ "Programming":["Python","SQL"],
+ "Data Science & Analytics":["Data Analysis","Data Cleaning","Exploratory Data Analysis","Data Mining","Statistics","Data Visualization"],
+ "Machine Learning & AI":["Machine Learning","Supervised Learning","Deep Learning Fundamentals","Artificial Intelligence"],
+ "Computer Vision":["Computer Vision Fundamentals","CNN","Image Classification","Transfer Learning"],
+ "Libraries & Frameworks":["Pandas","NumPy","Matplotlib","Scikit-learn","PyTorch"],
+ "Database":["MySQL"],
+ "Tools":["Power BI","Git","GitHub","Google Colab","Jupyter Notebook"],
+ "Web Application Development":["Flask","Streamlit"],
+ "LLM Integration":["Groq API","LLM Integration"]
+};
+const PROJECTS=[
+{id:"project-skin",featured:true,title:"Skin Disease Chatbot Assistant: A Web-Based Diagnostic Tool",short:"Skin Disease Chatbot Assistant",
+ cat:"Artificial Intelligence | Computer Vision | Deep Learning | NLP/LLM",
+ summary:"A web-based academic prototype that combines deep learning-based skin lesion image classification with an AI-powered conversational assistant. Uploaded skin images are analyzed with a ResNet-50 model, and an LLM-based chatbot provides contextual informational responses.",
+ objective:"Develop an interactive web application that integrates computer vision-based image classification and conversational AI to provide educational skin-related information through an accessible interface.",
+ tech:["Python","PyTorch","ResNet-50","Transfer Learning","Flask","Streamlit","Groq API","LLaMA 3.3 70B","Computer Vision","Deep Learning","HAM10000"],
+ dataset:"HAM10000",
+ workflow:["Users upload a skin image through the web interface.","The image is processed by a deep learning classification pipeline.","A ResNet-50 model generates the classification output and confidence score.","The application provides contextual information to the conversational assistant.","Users interact with the assistant by describing symptoms or asking relevant questions.","The chatbot generates contextual responses through an LLM integration."],
+ features:["Skin image upload","CNN-based image classification","ResNet-50 transfer learning","Confidence score","Conversational AI assistant","English, Roman Urdu and Urdu script interaction","Image and text guardrails","Streamlit interface and Flask backend"],
+ highlights:["Integrated deep learning image classification with conversational AI.","Developed a functional web application.","Used transfer learning for image classification.","Implemented image and text-based interaction.","Developed a multilingual chatbot interaction flow."],
+ disclaimer:"This project is an academic prototype developed for educational purposes and is not intended to replace professional medical diagnosis or treatment.",
+ extra:[["Challenges and learning","Add your own notes here: what was difficult, what you changed, what you learned."]],
+ github:"",demo:""},
+{id:"project-netflix",title:"Netflix Data Analysis",cat:"Data Analytics | Python | Exploratory Data Analysis",
+ summary:"An exploratory data analysis project analyzing Netflix content data with Python. It covers data cleaning, dataset structure, patterns, distributions and visual insights to better understand the content catalog.",
+ objective:"Explore and analyze Netflix data through data cleaning, exploratory analysis and visualization.",
+ tech:["Python","Pandas","NumPy","Matplotlib","Jupyter Notebook","Google Colab"],
+ dataset:"Add dataset name and source here.",
+ workflow:["Data preprocessing","Data cleaning","Exploratory data analysis","Visualization","Trend exploration","Data-driven insights"],
+ features:["Data preprocessing","Data cleaning","Exploratory Data Analysis","Visualization","Trend exploration","Data-driven insights"],
+ findings:true,github:"",demo:""},
+{id:"project-hr",title:"HR Analytics Dashboard",cat:"Business Intelligence | Power BI | Data Analytics",
+ summary:"An interactive Power BI dashboard designed to explore and visualize HR-related data, turning raw data into structured visual insights through interactive dashboard components.",
+ objective:"",tech:["Power BI","Data Visualization","Business Intelligence","Data Analytics"],
+ features:["Dashboard features: add your own list here."],findings:true,github:"",demo:""}
+];
+const RESEARCH=[["Computer Vision","Teaching machines to interpret visual information."],["Few-Shot Learning","Generalizing from very limited labeled data."],["Self-Supervised Learning","Learning useful representations without labels."],["Deep Learning","Neural architectures and how they learn."],["Machine Learning","Foundations of learning from data."],["Artificial Intelligence","Intelligent systems that solve complex problems."]];
+const CERTS=[{title:"Data Mining Certification",org:"NAVTTC",date:"",img:"",link:""},{title:"Power BI Certification",org:"Issuing organization: add here",date:"",img:"",link:""}];
+const NAV=["Home","About","Skills","Projects","Research","Education","Certifications","Contact"];
+/* ================================================= */
+
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tags=a=>a.map(t=>`<span class="tag">${esc(t)}</span>`).join("");
+const link=(u,t,cls="")=>u?`<a class="btn ${cls}" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn" aria-disabled="true" style="opacity:.55;cursor:default" title="Add your link in SITE / PROJECTS">${t} (add link)</span>`;
+const cvBtn=(cls="")=>SITE.cv?`<a class="btn ${cls}" href="${esc(SITE.cv)}" download>Download My CV</a>`:`<span class="btn ${cls}" style="opacity:.7;cursor:default" title="Set SITE.cv to your PDF">Download My CV (add PDF)</span>`;
+const portrait=(lbl)=>`<div class="frame">${SITE.photo?`<img src="${esc(SITE.photo)}" alt="Portrait of Nowsherwan Khan">`:`<span>${lbl}<br>Add your photo in SITE.photo</span>`}</div>`;
+
+const heroViz=`<svg viewBox="0 0 400 500" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="currentColor" style="color:var(--ac)" opacity=".5">
+<g stroke-width="1"><rect x="40" y="70" width="46" height="46" rx="4"/><rect x="40" y="130" width="46" height="46" rx="4"/><rect x="40" y="190" width="46" height="46" rx="4"/></g>
+<path class="flow" d="M86 93C140 93 140 150 190 150M86 153C140 153 140 150 190 150M86 213C140 213 140 150 190 150"/>
+<g stroke-width="1.2"><circle cx="200" cy="110" r="9"/><circle cx="200" cy="150" r="9"/><circle cx="200" cy="190" r="9"/><circle cx="270" cy="130" r="9"/><circle cx="270" cy="170" r="9"/></g>
+<path class="flow" d="M209 110L261 130M209 110L261 170M209 150L261 130M209 150L261 170M209 190L261 130M209 190L261 170M279 130L330 150M279 170L330 150"/>
+<circle cx="340" cy="150" r="9" fill="var(--ac)" stroke="none" opacity=".8"/></g></svg>`;
+
+function Home(){
+ const proj=PROJECTS.map(p=>`<article class="card proj ${p.featured?"feat":""}"><div><div class="shot">Project screenshot placeholder</div></div><div style="display:flex;flex-direction:column;gap:6px"><div class="cat">${esc(p.cat)}</div><h3>${esc(p.title)}</h3><p style="color:var(--mu)">${esc(p.summary)}</p><div>${tags(p.tech.slice(0,p.featured?8:6))}</div><div class="row"><a class="btn p" href="#${p.id}">View Details</a>${link(p.github,"GitHub")}${link(p.demo,"Demo")}</div></div></article>`).join("");
+ return `
+<section class="hero" id="home"><div class="w hg"><div class="reveal">
+<div class="status"><span class="dot"></span>Open to Opportunities</div>
+<p class="role">Data Science Graduate | AI & ML Enthusiast</p>
+<h1>Building Intelligent Solutions Through Data & AI.</h1>
+<p class="sub" style="margin-bottom:0">I’m Nowsherwan Khan, a Data Science graduate passionate about Artificial Intelligence, Machine Learning, Data Analytics and Computer Vision. I build data-driven applications and explore intelligent solutions to real-world problems.</p>
+<p style="color:var(--mu);margin-top:14px">Peshawar, Pakistan</p>
+<div class="ctas"><a class="btn p" href="#projects" data-s="projects">Explore My Projects</a>${cvBtn()}<a class="btn" href="#contact" data-s="contact">Let’s Connect</a></div></div>
+<div class="reveal">${(()=>{return `<div class="frame">${SITE.photo?`<img src="${esc(SITE.photo)}" alt="Portrait of Nowsherwan Khan">`:`${heroViz}<span style="position:relative;background:var(--bg2);padding:8px 14px;border-radius:8px;border:1px dashed var(--line)">Portrait placeholder<br>Set SITE.photo</span>`}</div>`})()}</div></div></section>
+<section id="about"><div class="w ag"><div>${portrait("About photo")}</div><div><h2>About Me</h2>
+<p>I am a Data Science graduate from the Institute of Management Sciences, Peshawar, with a passion for Artificial Intelligence, Machine Learning, Data Analytics and Computer Vision.</p>
+<p>During my academic journey, I developed an understanding of programming, statistical analysis, data mining, machine learning, data visualization and deep learning. I enjoy learning through practical projects, exploring new technologies and transforming ideas into working applications.</p>
+<p>One of my most meaningful academic projects was developing a Skin Disease Chatbot Assistant, which combined Computer Vision, deep learning-based image classification and conversational AI within a web application.</p>
+<p>Currently, I am strengthening my foundations in Machine Learning and Computer Vision, with a particular interest in Few-Shot Learning and Self-Supervised Learning. I aspire to pursue advanced studies and contribute to meaningful AI research and applications.</p>
+<ul class="hl"><li>BS Data Science Graduate</li><li>Practical AI application development</li><li>Data analytics and visualization</li><li>Machine Learning foundations</li><li>Computer Vision research interests</li></ul>
+<div class="pipe"><strong>Academic journey</strong><small>2022 – IMSciences, Peshawar begins · 2026 – BS Data Science · CGPA 3.19/4.00</small></div></div></div></section>
+<section id="skills"><div class="w"><h2>Technical Skills</h2><p class="sub">The tools and concepts I work with, grouped by area.</p><div class="skills">${Object.entries(SKILLS).map(([k,v])=>`<div class="card"><h3>${esc(k)}</h3>${tags(v)}</div>`).join("")}</div></div></section>
+<section id="projects"><div class="w"><h2>Featured Projects</h2><p class="sub">Applied work across AI, computer vision, analytics and business intelligence.</p><div class="cards" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">${proj}<div class="card future"><div><h3>More projects coming</h3><p>Future Machine Learning, Computer Vision and AI research projects will appear here. Add an entry to PROJECTS to publish one.</p></div></div></div></div></section>
+<section id="research"><div class="w"><h2>Research Interests</h2><p class="sub">Exploring how intelligent systems can learn, understand and solve complex problems.</p>
+<div class="cards">${RESEARCH.map(r=>`<div class="card"><h3>${r[0]}</h3><p style="color:var(--mu);margin:0">${r[1]}</p></div>`).join("")}</div>
+<p style="margin-top:28px;color:var(--mu)">I am particularly interested in Few-Shot Learning and Self-Supervised Learning, exploring how models can learn useful representations, generalize with limited labeled data and improve learning efficiency.</p>
+<div class="two"><div class="ph">Future research projects: add here</div><div class="ph">Future publications: add here</div></div></div></section>
+<section id="education"><div class="w"><h2>Education</h2><div class="tl"><h3>Bachelor of Science in Data Science</h3><div class="meta">Institute of Management Sciences (IMSciences), Peshawar · 2022–2026 · CGPA 3.19/4.00</div><p style="color:var(--mu)">Developed academic foundations in Data Science, Programming, Statistics, Data Mining, Database Systems, Data Analysis, Machine Learning, Artificial Intelligence and related computational disciplines.</p></div></div></section>
+<section id="certifications"><div class="w"><h2>Certifications</h2><div class="cards">${CERTS.map(c=>`<div class="card">${c.img?`<img src="${esc(c.img)}" alt="" style="width:100%;border-radius:8px;margin-bottom:12px">`:`<div class="shot">Certificate image placeholder</div>`}<h3>${esc(c.title)}</h3><div class="meta">${esc(c.org)} · ${esc(c.date||"Date: add here")}</div>${c.link?`<a href="${esc(c.link)}" target="_blank" rel="noopener">Verify certificate</a>`:`<span style="color:var(--mu);font-size:.9rem">Verification link: add here</span>`}</div>`).join("")}</div></div></section>
+<section><div class="w"><div class="cta-box"><h2>Explore My Professional Profile</h2><p>Explore my academic background, technical skills, projects and journey in Data Science and Artificial Intelligence.</p>${cvBtn("p")}</div></div></section>
+<section id="contact"><div class="w cg"><div><h2>Let’s Connect</h2><p class="sub">I’m open to exploring professional opportunities, internships, collaborations, research discussions and projects related to Data Science, Artificial Intelligence and Computer Vision.</p>
+<div class="cl">${contactLinks()}</div></div>
+<form id="cf" novalidate><label>Name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>Subject<input name="subject" required></label><label>Message<textarea name="message" required></textarea></label><button class="btn p" type="submit" style="justify-self:start">Send Message</button><div id="fm" role="status"></div></form></div></section>`;
+}
+function contactLinks(){
+ const L=[["Email",SITE.email&&"mailto:"+SITE.email,SITE.email],["LinkedIn",SITE.linkedin,SITE.linkedin],["GitHub",SITE.github,SITE.github]];
+ return L.map(([n,u,t])=>u?`<a href="${esc(u)}" target="_blank" rel="noopener">${n}<small>${esc(t)}</small></a>`:`<a href="#contact" data-s="contact" style="opacity:.7">${n}<small>Add your ${n} in SITE</small></a>`).join("");
+}
+function Detail(p){
+ const L=(a)=>`<ul class="hl">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+ const h=(t,b)=>`<div class="blk"><h2 style="font-size:1.5rem">${t}</h2>${b}</div>`;
+ return `<div class="w dl"><a class="btn back" href="#projects" data-s="projects">Back to projects</a>
+<div class="cat" style="color:var(--ac);font-weight:600">${esc(p.cat)}</div><h1 style="font-size:clamp(2rem,4.5vw,3.2rem)">${esc(p.title)}</h1>
+<div class="row" style="padding:0">${link(p.github,"GitHub","p")}${link(p.demo,"Demo")}</div>
+${p.disclaimer?`<div class="disc">${esc(p.disclaimer)}</div>`:""}
+${h("Project overview",`<p>${esc(p.summary)}</p>${p.objective?`<p style="color:var(--mu)"><strong style="color:var(--tx)">Objective:</strong> ${esc(p.objective)}</p>`:""}`)}
+${p.id==="project-skin"?h("Architecture",`<div class="ph" style="padding:70px 18px">Architecture diagram placeholder<br>Upload → ResNet-50 classifier → confidence score → Groq LLM assistant</div>`):""}
+${h(p.id==="project-hr"?"Dashboard screenshot":"Screenshots and visualizations",`<div class="two"><div class="ph" style="padding:60px 18px">Image placeholder</div><div class="ph" style="padding:60px 18px">Image placeholder</div></div>`)}
+${h("Technical stack",`<div>${tags(p.tech)}</div>${p.dataset?`<p style="color:var(--mu)">Dataset: ${esc(p.dataset)}</p>`:""}`)}
+${p.workflow?h(p.id==="project-skin"?"How it works":"Methodology",`<ol class="steps">${p.workflow.map(x=>`<li>${esc(x)}</li>`).join("")}</ol>`):""}
+${p.features?h("Features",L(p.features)):""}
+${p.highlights?h("Project highlights",L(p.highlights)):""}
+${p.findings?h("Key findings and insights",`<div class="ph">Add your findings here once you have written them up.</div>`):""}
+${(p.extra||[]).map(e=>h(e[0],`<div class="ph" style="text-align:left">${esc(e[1])}</div>`)).join("")}
+</div>`;
+}
+function route(first){
+ const id=location.hash.slice(1),p=PROJECTS.find(x=>x.id===id);
+ const app=$("#app");
+ if(p){app.innerHTML=Detail(p);document.title=p.short?p.short+" – Nowsherwan Khan":p.title+" – Nowsherwan Khan";window.scrollTo(0,0);app.dataset.v="d";}
+ else{
+  if(app.dataset.v!=="h"){app.innerHTML=Home();app.dataset.v="h";bind();document.title="Nowsherwan Khan – Data Science Graduate | AI & ML";}
+  const t=id&&document.getElementById(id);
+  if(t)t.scrollIntoView();else if(!first||!id)window.scrollTo(0,0);
+ }
+}
+function bind(){
+ $("#cf").addEventListener("submit",async e=>{
+  e.preventDefault();const f=e.target,m=$("#fm");
+  if(!f.checkValidity()){m.textContent="Please fill in every field with a valid email address.";f.reportValidity();return}
+  if(!SITE.formEndpoint){m.textContent="The form is not connected yet, so nothing was sent. Use the email link above or set SITE.formEndpoint.";return}
+  try{const r=await fetch(SITE.formEndpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.fromEntries(new FormData(f)))});
+   if(!r.ok)throw 0;m.textContent="Message sent.";f.reset()}catch(_){m.textContent="Could not send the message. Please try again or use email."}
+ });
+}
+$("#lk").innerHTML=NAV.map(n=>`<a href="#${n.toLowerCase()}">${n}</a>`).join("")+`<a class="btn p" href="#contact">Let’s Connect</a>`;
+$("#fl").innerHTML=NAV.slice(1).map(n=>`<a href="#${n.toLowerCase()}">${n}</a>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+$("#mb").onclick=()=>{const o=$("#lk").classList.toggle("open");$("#mb").setAttribute("aria-expanded",o)};
+document.addEventListener("click",e=>{
+ const a=e.target.closest("a[href^='#']");if(!a)return;
+ $("#lk").classList.remove("open");$("#mb").setAttribute("aria-expanded","false");
+ const id=a.getAttribute("href").slice(1);
+ if(id==="home"||document.getElementById(id)){e.preventDefault();const same=location.hash==="#"+id;history.replaceState(null,"","#"+id);route();if(same&&id==="home")window.scrollTo({top:0,behavior:"smooth"})}
+});
+addEventListener("hashchange",()=>route());
+route(true);
+</script>
+</body>
+</html>
